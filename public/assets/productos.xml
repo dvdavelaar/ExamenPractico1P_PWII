@@ -1,0 +1,65 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<productos>
+
+    <producto id="1">
+        <id>1</id>
+        <nombre>Sushi Roll California</nombre>
+        <precio>120.00</precio>
+        <imagen>https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTgeyVa2Inp35H_X9Fq2vIzDjpM_H24r6FS4Q&amp;s</imagen>
+        <categoria>Comida Japonesa</categoria>
+        <descripcion>
+            Rollo de arroz con alga nori, relleno de cangrejo, aguacate y pepino.
+        </descripcion>
+        <disponible>true</disponible>
+    </producto>
+
+    <producto id="2">
+        <id>2</id>
+        <nombre>Ramen Tonkotsu</nombre>
+        <precio>180.00</precio>
+        <imagen>https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRf_QsdWAD8w7a7_DquOXrawBG_aDuBbD6hng&amp;s</imagen>
+        <categoria>Comida Japonesa</categoria>
+        <descripcion>
+            Sopa tradicional japonesa con caldo de cerdo, fideos, huevo y cerdo chashu.
+        </descripcion>
+        <disponible>true</disponible>
+    </producto>
+
+    <producto id="3">
+        <id>3</id>
+        <nombre>Tempura de Camarón</nombre>
+        <precio>150.00</precio>
+        <imagen>https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSOeE9EZqo05KYVXEI4Zbu93ehqHoJOSsZI-Q&amp;s</imagen>
+        <categoria>Comida Japonesa</categoria>
+        <descripcion>
+            Camarones rebozados y fritos al estilo japonés, acompañados de salsa tentsuyu.
+        </descripcion>
+        <disponible>true</disponible>
+    </producto>
+
+    <producto id="4">
+        <id>4</id>
+        <nombre>Yakimeshi Mixto</nombre>
+        <precio>130.00</precio>
+        <imagen>https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTnBo43nat5Sk2eT8Rx_zKyzYUWJOKTRAha1g&amp;s</imagen>
+        <categoria>Comida Japonesa</categoria>
+        <descripcion>
+            Arroz frito japonés con pollo, res, verduras y salsa de soya.
+        </descripcion>
+        <disponible>true</disponible>
+    </producto>
+
+    <producto id="5">
+        <id>5</id>
+        <nombre>Mochi de Matcha</nombre>
+        <precio>90.00</precio>
+        <imagen>https://i.blogs.es/f330c5/mochi-de-matcha/650_1200.jpg</imagen>
+        <categoria>Postre Japonés</categoria>
+        <descripcion>
+            Postre tradicional japonés relleno de helado sabor té verde.
+        </descripcion>
+        <disponible>true</disponible>
+    </producto>
+
+</productos>
+

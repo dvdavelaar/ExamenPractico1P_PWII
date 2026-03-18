@@ -1,0 +1,41 @@
+<header class="header">
+  <div class="header-content">
+    <button class="btn-volver" (click)="volverAlCatalogo()">← Volver</button>
+    <h1 class="header-title">Carrito</h1>
+    <div class="header-spacer"></div>
+  </div>
+</header>
+
+<section class="cart-container">
+  @if (items().length === 0) {
+    <p class="empty">Tu carrito está vacío.</p>
+  } @else {
+    <ul class="list">
+      @for (item of items(); track item.producto.id) {
+        <li class="item">
+          <span class="line">{{ item.producto.name }}</span>
+          <span class="subtotal">{{ item.producto.price * item.cantidad | currency:'MXN' }}</span>
+
+          <div class="quantity-controls">
+            <button class="btn qty-btn" (click)="reducir(item.producto.id)">−</button>
+            <span class="cantidad">{{ item.cantidad }}</span>
+            <button class="btn qty-btn" (click)="aumentar(item.producto.id)">+</button>
+          </div>
+
+          <button class="btn danger" (click)="quitar(item.producto.id)">
+            Quitar
+          </button>
+        </li>
+      }
+    </ul>
+
+    <div class="total">
+      Total: {{ total() | currency:'MXN' }}
+    </div>
+
+    <div class="actions">
+      <button class="btn vaciar" (click)="vaciar()">Vaciar carrito</button>
+      <button class="btn exportar" (click)="exportarXML()">Exportar Recibo XML</button>
+    </div>
+  }
+</section>
